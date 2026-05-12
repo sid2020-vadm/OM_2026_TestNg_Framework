@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" thread-count="2" parallel="methods">
+    <test verbose="2" preserve-order="true" name="CHROME" thread-count="6" parallel="methods">
+        <parameter name="browser" value="CHROME"/>
+        <packages>
+            <package name="tests"/>
+        </packages>
+    </test>
+
+<!--    <test verbose="2" preserve-order="true" name="CHROME" thread-count="2" parallel="methods">-->
+<!--        <parameter name="browser" value="CHROME"/>-->
+<!--        <classes>-->
+<!--            <class name="tests.MyFirstTestCase">-->
+<!--                <methods>-->
+<!--                    <include name="guestCheckoutUsingDirectBankTransfer"/>-->
+<!--                    <include name="loginCheckoutUsingDirectBankTransfer"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test verbose="2" preserve-order="true" name="FIREFOX">
+        <parameter name="browser" value="FIREFOX"/>
+        <classes>
+            <class name="tests.MyFirstTestCase">
+                <methods>
+                    <include name="guestCheckoutUsingDirectBankTransfer"/>
+                    <include name="loginCheckoutUsingDirectBankTransfer"/>
+                </methods>
+            </class>
+        </classes>
+    </test>-->
+</suite>
